@@ -1,33 +1,28 @@
 # ElemGirls™ Studio
 
-**ElemGirls™ Studio** es un proyecto independiente para crear y organizar series, historias y episodios animados ambientados en el universo ElemGirls™.
+Herramienta web independiente para organizar series y escribir historias ambientadas en el universo ElemGirls™.
 
-> Este repositorio comienza como un MVP de organización creativa. No es el videojuego ElemGirls™ ni ElemGirls Link, y las ideas creadas aquí no son canon oficial salvo confirmación explícita del creador.
+## Funciones
 
-## MVP actual
+- Crear múltiples series y episodios.
+- Clasificar proyectos como Propuesta, No confirmado u Oficial.
+- Editor de guion por episodio con escenas, escenarios y descripciones visuales.
+- Diálogos por escena con personaje, texto y dirección o emoción.
+- Catálogo oficial cargado desde el repositorio ElemGirls: https://github.com/Reaccionador2Jeje/ElemGirls/blob/main/src/catalog.json
+- Vista previa navegable de escenas y diálogos.
+- Guardado local automático, exportación e importación JSON.
+- Diseño adaptable a escritorio y móvil.
 
-- Crear y organizar varias series.
-- Añadir episodios con título y sinopsis.
-- Marcar cada proyecto como **Propuesta**, **No confirmado** u **Oficial**.
-- Guardar los proyectos localmente en el navegador.
-- Exportar e importar proyectos en formato JSON.
-- Interfaz adaptable a escritorio y móvil.
+## Uso
 
-## Probarlo
+Abre index.html o visita GitHub Pages. No requiere instalación, servidor permanente, cuenta ni token de GitHub para crear y editar proyectos.
 
-Abre `index.html` en un navegador moderno. No requiere instalación ni servidor para el MVP.
+## Datos y canon
 
-## Datos y privacidad
+Los proyectos se guardan en localStorage del navegador actual. Exporta copias JSON para respaldarlos o moverlos a otro dispositivo. El catálogo se consulta desde el repositorio oficial de ElemGirls; si no hay conexión, se puede seguir escribiendo usando Narrador. Las historias creadas en Studio no se convierten automáticamente en canon oficial.
 
-Los proyectos se guardan en `localStorage` del navegador y dispositivo actual; no se envían a un servidor. Usa **Exportar proyecto** para guardar una copia JSON. Borrar los datos del navegador puede borrar proyectos no exportados.
+- Repositorio ElemGirls: https://github.com/Reaccionador2Jeje/ElemGirls
+- Catálogo oficial: https://github.com/Reaccionador2Jeje/ElemGirls/blob/main/src/catalog.json
+- Sitio ElemGirls: https://Reaccionador2Jeje.github.io/ElemGirls
 
-## Coherencia de ElemGirls™
-
-El catálogo oficial `catalog.json` del proyecto original es la referencia prioritaria para nombres, identificadores, elementos, personalidades, historias y características. Este MVP todavía no sincroniza ni copia el catálogo: hasta integrar una fuente verificable, no asumas datos de personajes ni presentes contenido nuevo como canon.
-
-- Proyecto oficial: [ElemGirls™](https://github.com/Reaccionador2Jeje/ElemGirls)
-- Sitio del videojuego: [Reaccionador2Jeje.github.io/ElemGirls](https://Reaccionador2Jeje.github.io/ElemGirls)
-
-## Estado
-
-Prototipo inicial. Las funciones de guion avanzado, storyboard, generación de animación/audio, sincronización del catálogo y publicación de episodios **no están implementadas**.
+La sincronización multi-dispositivo, colaboración, publicación remota y generación de animación/audio todavía no están implementadas.

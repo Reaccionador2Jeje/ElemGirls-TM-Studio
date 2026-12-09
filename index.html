@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111f">
+  <title>ElemGirls™ Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ElemGirls Studio inicio"><span class="brand-mark">✦</span><span>ElemGirls<span class="trademark">™</span><small>STORY STUDIO</small></span></a>
+    <div class="top-actions"><span class="save-state" id="saveState">Guardado en este dispositivo</span><button class="button button-quiet" id="exportBtn" type="button">Exportar proyecto</button></div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-label">TU ESPACIO</div>
+      <button class="nav-item active" id="homeNav" type="button"><span>▦</span> Mis series</button>
+      <div class="sidebar-note"><span class="note-star">✦</span><p>Un espacio para dar forma a historias, episodios y proyectos animados de ElemGirls™.</p></div>
+      <div class="canon-note"><strong>Coherencia del universo</strong><p>Usa el catálogo oficial como referencia. Lo que aún no esté confirmado no se presenta como canon.</p><a href="https://github.com/Reaccionador2Jeje/ElemGirls" target="_blank" rel="noreferrer">Ver proyecto oficial ↗</a></div>
+      <div class="sidebar-footer">MVP · Tus datos se guardan localmente</div>
+    </aside>
+    <section class="content" id="app" aria-live="polite"></section>
+  </main>
+  <dialog id="seriesDialog">
+    <form id="seriesForm" method="dialog">
+      <div class="dialog-top"><div><span class="eyebrow">NUEVO PROYECTO</span><h2>Crear una serie</h2></div><button class="icon-button" type="button" id="closeDialog" aria-label="Cerrar">×</button></div>
+      <label for="seriesTitle">Nombre de la serie</label><input id="seriesTitle" name="title" maxlength="100" placeholder="Ej. Una aventura elemental" required>
+      <label for="seriesDescription">Idea o descripción <span class="optional">opcional</span></label><textarea id="seriesDescription" name="description" rows="3" maxlength="800" placeholder="¿De qué tratará? Puedes dejarlo en borrador."></textarea>
+      <label for="canonStatus">Estado de la idea</label><select id="canonStatus" name="status"><option value="propuesta">Propuesta — todavía no es canon</option><option value="no-confirmado">No confirmado</option><option value="oficial">Oficial — confirmado por el creador</option></select>
+      <div class="dialog-actions"><button class="button button-quiet" type="button" id="cancelDialog">Cancelar</button><button class="button button-primary" type="submit">Crear serie <span>→</span></button></div>
+    </form>
+  </dialog>
+  <input id="importInput" type="file" accept="application/json,.json" hidden>
+  <script src="app.js"></script>
+</body>
+</html>
